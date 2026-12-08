@@ -1,0 +1,20 @@
+# API credentials and local environment overrides
+.env
+.env.*
+!.env.example
+
+# Go build and test artifacts
+/subtitler
+/subtitler.exe
+/.subtitler-go-cache/
+*.test
+*.test.exe
+/coverage.out
+
+# Local project walkthrough
+/subtitler-guide.fa.docx
+
+# Translation output, checkpoints, and temporary writes
+/output/
+*.progress.json
+.subtitler-*
